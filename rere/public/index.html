@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Djaloe Coffee Roastery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav id="navbar" class="navbar">
+    <div class="container">
+      <div class="navbar-inner" id="navbarPill">
+
+        <!-- Logo -->
+        <button class="logo-btn" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })">
+          <div class="logo-inner">
+            <span class="logo-line hidden-sm"></span>
+            <span class="logo-text">Djaloe</span>
+            <span class="logo-star">✦</span>
+            <span class="logo-text">Coffee</span>
+            <span class="logo-line hidden-sm"></span>
+          </div>
+        </button>
+
+        <!-- Desktop Links -->
+        <div class="nav-links" id="navLinks">
+          <button class="nav-link" onclick="scrollTo('about')">About</button>
+          <button class="nav-link" onclick="scrollTo('products')">Origins</button>
+          <button class="nav-link" onclick="scrollTo('gallery')">Gallery</button>
+          <button class="nav-link" onclick="scrollTo('blog')">Reviews</button>
+          <button class="nav-link" onclick="scrollTo('contact')">Contact</button>
+        </div>
+
+        <!-- Right Actions -->
+        <div class="nav-actions hidden-md">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme" onclick="toggleTheme()">
+            <svg id="iconMoon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg id="iconSun" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display:none"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
+          <button class="btn-visit" onclick="scrollTo('contact')">Visit Us</button>
+        </div>
+
+        <!-- Mobile Actions -->
+        <div class="nav-mobile-actions show-md">
+          <button class="hamburger" id="hamburger" onclick="toggleMobileMenu()">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="4" x2="20" y1="7" y2="7"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="17" y2="17"/>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <button class="mobile-nav-link" onclick="scrollTo('about')">About</button>
+      <button class="mobile-nav-link" onclick="scrollTo('products')">Origins</button>
+      <button class="mobile-nav-link" onclick="scrollTo('gallery')">Gallery</button>
+      <button class="mobile-nav-link" onclick="scrollTo('blog')">Reviews</button>
+      <button class="mobile-nav-link" onclick="scrollTo('contact')">Contact</button>
+      <button class="btn-visit mobile-visit" onclick="scrollTo('contact')">Visit Us</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero vignette">
+    <div class="hero-bg">
+      <div class="hero-overlay-gradient"></div>
+      <div class="hero-overlay-dark"></div>
+      <div class="hero-radial-bg">
+        <div class="hero-hatch"></div>
+        <div class="hero-glow"></div>
+      </div>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-text-block">
+
+        <div class="hero-badge fade-up" data-delay="0.1">
+          <span class="badge-line"></span>
+          <span class="badge-text">Est. 2019</span>
+          <span class="badge-dot">✦</span>
+          <span class="badge-sub">Specialty Roastery</span>
+          <span class="badge-dot">✦</span>
+          <span class="badge-sub">Bintaro</span>
+          <span class="badge-line"></span>
+        </div>
+
+        <h1 class="hero-h1 fade-up" data-delay="0.3">The Art of</h1>
+        <h1 class="hero-h1 italic primary fade-up" data-delay="0.42">Perfect</h1>
+        <h1 class="hero-h1 fade-up" data-delay="0.54">Coffee.</h1>
+
+      </div>
+
+      <!-- Stats -->
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-value">7</div>
+            <div class="stat-label">Years Roasting</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">12</div>
+            <div class="stat-label">Origins Sourced</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-value">11K+</div>
+            <div class="stat-label">Happy Guests</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about section-bg-background">
+    <!-- Watermark -->
+    <div class="watermark">Cintai Produk Lokal</div>
+
+    <div class="container">
+      <div class="WhatsApp Image 2026-04-05 at 19.41.46.jpeg" data-direction="up">The Roastery Story</div>
+
+      <div class="about-grid">
+        <div class="about-text scroll-fade" data-direction="left">
+          <h2 class="section-h2">A Love Letter to</h2>
+          <h2 class="section-h2 italic muted">Indonesian Soil</h2>
+
+          <div class="about-body">
+            <p>Djaloe Coffee Roastery lahir di Bintaro pada tahun 2019 dari kecintaan kami terhadap kekayaan alam Indonesia. Kami percaya bahwa tanah vulkanik Nusantara menyimpan potensi rasa yang tak tertandingi.</p>
+            <p>Sebagai specialty roastery, kami tidak hanya menyangrai biji kopi; kami menceritakan perjalanan panjang dari petani lokal hingga ke cangkir Anda. Setiap batch di-roast dengan presisi untuk menonjolkan karakter unik dari masing-masing daerah.</p>
+          </div>
+
+          <div class="pull-quote">
+            <div class="pull-quote-bar"></div>
+            <div class="pull-quote-mark">"</div>
+            <p class="pull-quote-text">Cintai Produk Lokal bukan sekadar slogan, melainkan komitmen kami untuk memajukan industri kopi Tanah Air.</p>
+          </div>
+
+          <div class="tag-row">
+            <span class="vintage-tag">Single Origin</span>
+            <span class="vintage-tag">House Blend</span>
+            <span class="vintage-tag">Jasa Roasting</span>
+            <span class="vintage-tag">Gula Aren</span>
+          </div>
+        </div>
+
+        <div class="about-image-wrap vintage-frame scroll-fade" data-direction="right">
+          <div class="about-image">
+            <div class="about-image-inner">
+              <div class="about-emoji">☕</div>
+              <div class="vintage-rule"><span class="italic primary-text" style="font-family: 'Playfair Display', serif; font-style: italic;">Djaloe Roastery</span></div>
+              <div class="about-caption">Est. 2019 · Bintaro, Indonesia</div>
+            </div>
+            <div class="about-sepia-overlay"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products" class="products section-bg-card">
+    <div class="products-grid-overlay"></div>
+    <div class="container">
+      <div class="vintage-rule scroll-fade" data-direction="up">Our Selection</div>
+
+      <div class="products-header">
+        <h2 class="products-title scroll-fade" data-direction="up" data-delay="0.1">
+          Curated<br><span class="italic muted font-normal">Origins</span>
+        </h2>
+        <p class="products-desc scroll-fade" data-direction="up" data-delay="0.2">
+          Enam pilihan biji kopi single origin terbaik dari penjuru Nusantara.
+        </p>
+      </div>
+
+      <div class="products-cards" id="productsGrid">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="gallery section-bg-background">
+    <div class="container gallery-header">
+      <div class="vintage-rule scroll-fade" data-direction="up">Atmosphere</div>
+      <div class="gallery-title-row">
+        <h2 class="gallery-title scroll-fade" data-direction="up" data-delay="0.1">
+          Visual <span class="italic muted font-normal">Stories</span>
+        </h2>
+        <p class="gallery-desc scroll-fade hidden-sm" data-delay="0.2">
+          Lebih dari sekadar secangkir kopi. Ini adalah tentang proses, dedikasi, dan kultur yang terbangun di Djaloe.
+        </p>
+      </div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item scroll-fade-alt" data-dir="up" data-delay="0">
+        <div class="gallery-inner g1">
+          <div class="gallery-vignette"></div>
+          <div class="gallery-dbl-border-outer"></div>
+          <div class="gallery-dbl-border-inner"></div>
+          <span class="gallery-icon">☕</span>
+          <div class="gallery-meta">
+            <div class="gallery-no">No. 01</div>
+            <div class="gallery-label">Latte Art</div>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item scroll-fade-alt" data-dir="down" data-delay="0.1">
+        <div class="gallery-inner g2">
+          <div class="gallery-vignette"></div>
+          <div class="gallery-dbl-border-outer"></div>
+          <div class="gallery-dbl-border-inner"></div>
+          <span class="gallery-icon">🫗</span>
+          <div class="gallery-meta">
+            <div class="gallery-no">No. 02</div>
+            <div class="gallery-label">Pour Over</div>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item scroll-fade-alt" data-dir="up" data-delay="0.2">
+        <div class="gallery-inner g3">
+          <div class="gallery-vignette"></div>
+          <div class="gallery-dbl-border-outer"></div>
+          <div class="gallery-dbl-border-inner"></div>
+          <span class="gallery-icon">🔥</span>
+          <div class="gallery-meta">
+            <div class="gallery-no">No. 03</div>
+            <div class="gallery-label">Roastery</div>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-item scroll-fade-alt" data-dir="down" data-delay="0.3">
+        <div class="gallery-inner g4">
+          <div class="gallery-vignette"></div>
+          <div class="gallery-dbl-border-outer"></div>
+          <div class="gallery-dbl-border-inner"></div>
+          <span class="gallery-icon">🌿</span>
+          <div class="gallery-meta">
+            <div class="gallery-no">No. 04</div>
+            <div class="gallery-label">Harvest</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="blog" class="testimonials section-bg-card">
+    <div class="container">
+      <div class="vintage-rule scroll-fade" data-direction="up">Customer Reviews</div>
+
+      <div class="testimonials-header">
+        <h2 class="testimonials-title scroll-fade" data-direction="up" data-delay="0.1">
+          What They <span class="italic muted font-normal">Say</span>
+        </h2>
+        <div class="rating-stamp scroll-fade" data-direction="up" data-delay="0.2">
+          <div class="rating-left">
+            <div class="rating-number">5.0</div>
+            <div class="stars">★★★★★</div>
+            <div class="rating-label">Google Rating</div>
+          </div>
+          <div class="rating-divider"></div>
+          <div class="rating-right">
+            <div class="google-star">★</div>
+            <div class="google-text">Google</div>
+            <div class="google-text">Maps</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="testimonials-grid" id="testimonialsGrid">
+        <!-- filled by JS -->
+      </div>
+
+      <div class="testimonials-cta scroll-fade" data-direction="up" data-delay="0.3">
+        <a href="https://linktr.ee/Djaloecoffeeroastery" target="_blank" rel="noopener noreferrer" class="btn-reviews">
+          Lihat Selengkapnya Tentang Kami
+          <span>→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section-bg-background">
+    <div class="contact-hatch"></div>
+    <div class="container">
+      <div class="vintage-rule scroll-fade" data-direction="up">Connect With Us</div>
+
+      <div class="contact-grid">
+        <div class="contact-left scroll-fade" data-direction="up">
+          <h2 class="section-h2">Let's Talk</h2>
+          <h2 class="section-h2 italic muted">Coffee.</h2>
+          <p class="contact-desc">
+            Tertarik untuk berkolaborasi, supply biji kopi untuk kedai Anda, atau sekadar bertanya tentang profil roasting kami? Hubungi kami langsung.
+          </p>
+
+          <div class="contact-list">
+            <a href="https://wa.me/6287872639755" target="_blank" rel="noopener noreferrer" class="contact-item contact-item-link">
+              <div class="contact-icon contact-icon-primary">📱</div>
+              <div class="contact-info">
+                <div class="contact-title">WhatsApp Kami</div>
+                <div class="contact-sub">+62 878 7263 9755</div>
+              </div>
+              <div class="contact-arrow">→</div>
+            </a>
+            <div class="contact-item">
+              <div class="contact-icon contact-icon-muted">📍</div>
+              <div class="contact-info">
+                <div class="contact-title">Lokasi Roastery</div>
+                <div class="contact-sub">Bintaro, Tangerang Selatan, Indonesia</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right scroll-fade" data-direction="up" data-delay="0.15">
+          <div class="contact-card vintage-frame">
+            <h3 class="contact-card-title">Find Us Online</h3>
+            <p class="contact-card-sub">Ikuti kami di media sosial</p>
+
+            <div class="social-grid">
+              <a href="https://www.instagram.com/djaloecoffeeroastery?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-item">
+                <span class="social-icon">📸</span>
+                <span class="social-label">Instagram</span>
+              </a>
+              <a href="https://www.tiktok.com/@djaloecoffeeroastery1?is_from_webapp=1&sender_device=pc" class="social-item">
+                <span class="social-icon">🎵</span>
+                <span class="social-label">TikTok</span>
+              </a>
+            </div>
+
+            <div class="store-section">
+              <h4 class="store-title">Official Store</h4>
+              <div class="store-list">
+                <a href="https://tk.tokopedia.com/ZSH5Ws53L/" class="store-item">
+                  <span>Tokopedia</span>
+                  <span>→</span>
+                </a>
+                <a href="https://vt.tiktok.com/ZSH5WGEBe/?page=Mall" class="store-item">
+                  <span>TikTok Shop</span>
+                  <span>→</span>
+                <a href="https://gofood.link/a/Gx3zyyh" class="store-item">
+                  <span>Gofood</span>
+                  <span>→</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top vintage-rule">
+      <span class="footer-top-text">Specialty Coffee Roastery · Bintaro, Indonesia</span>
+    </div>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <span class="footer-line"></span>
+          <span class="footer-logo-text">Djaloe</span>
+          <span class="footer-star">✦</span>
+          <span class="footer-logo-text">Coffee</span>
+          <span class="footer-line"></span>
+        </div>
+        <div class="footer-tagline">Cintai Produk Lokal</div>
+      </div>
+      <div class="footer-copy">
+        <p class="footer-copyright">© <span id="year"></span> Djaloe Coffee Roastery. All rights reserved.</p>
+        <p class="footer-est">Est. 2019 · Bintaro</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<h2>Tambah Product</h2>
+
+<input id="name" placeholder="Nama">
+<input id="origin" placeholder="Origin">
+<button onclick="addProduct()">Tambah</button>
+
+<script>
+async function addProduct() {
+  await fetch('/api/products', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({
+      id: Date.now().toString(),
+      name: document.getElementById('name').value,
+      origin: document.getElementById('origin').value,
+      description: "edit nanti",
+      roastLevel: "Medium",
+      notes: []
+    })
+  });
+
+  alert("Berhasil ditambah");
+}
+</script>
